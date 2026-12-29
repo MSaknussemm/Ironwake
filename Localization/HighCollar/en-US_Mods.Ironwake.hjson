@@ -1,0 +1,11 @@
+Items: {
+	WhiteHighCollarRobe: {
+		DisplayName: White Stand-Collar Robe
+		Tooltip: Body dye also colors the hem
+	}
+
+	TealHighCollarRobe: {
+		DisplayName: Teal Stand-Collar Robe
+		Tooltip: Body dye also colors the hem
+	}
+}

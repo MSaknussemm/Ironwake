@@ -1,0 +1,11 @@
+Items: {
+	WhiteHighCollarRobe: {
+		DisplayName: 白色立领长袍
+		Tooltip: 衣身和袍摆共用上身染料
+	}
+
+	TealHighCollarRobe: {
+		DisplayName: 青色立领长袍
+		Tooltip: 衣身和袍摆共用上身染料
+	}
+}

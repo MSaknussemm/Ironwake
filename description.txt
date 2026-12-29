@@ -1,0 +1,23 @@
+The WS's gear
+
+工作台　面部护具用 3 个铁锭或铅锭制作，提供 3 点防御。红蜻蜓可召唤幻象，按住右键 0.15 秒后松开即可冲刺并标记敌人。
+重型工作台　遗忘者之锤可挥击、冲撞和下砸。按住左键 0.6 秒后松开即可冲撞。撞中敌人、实心物块或平台顶面时释放冲击波。
+织布机　制作白色或青色的兜帽和长袍。长袍有普通、立领和短立领三种款式。
+远古操纵机　用夜明锭和四种天界碎片制作 The WS's Armor 和深紫斗篷。斗篷提供飞行、悬停和快速上升。
+
+The WS's Armor
+护面、胸甲和护腿共 54 点防御。用面部护具替代护面时共 43 点防御，套装效果相同。移速提高 10%，魔力消耗降低 25%，增加 3 个召唤栏位。
+穿齐后每 20 秒恢复 1 格充能，上限 6 格。满格时伤害提高 35%。自动格挡、传送和消弹漩涡各消耗 1 格。双击左或右方向键可冲刺，不消耗充能。
+默认按键为 V 传送、X 开启漩涡、G 点燃或熄灭暗炎。暗炎与盔甲伤害倍率相乘，最高 13.5 倍。暗炎阻止治疗，满血持续开启 15 秒也会致死。脱下套装仍会扣血。
+
+The WS's gear
+
+Work Bench · Craft the Face Guard with any 3 Iron or Lead Bars for 3 defense. Red Dragonfly summons phantoms. Hold right-click for 0.15 seconds and release to dash and mark enemies.
+Heavy Work Bench · Swing, rush or slam with The Mace of the Forgotten One. Hold left-click for 0.6 seconds and release to rush. Hitting enemies, solid blocks or platform tops releases a shockwave.
+Loom · Craft white and teal hoods and robes. Choose a plain robe, a stand collar or a low collar.
+Ancient Manipulator · Use Luminite Bars and all four fragments to craft The WS's Armor and the Deep Violet Cloak. The cloak lets you fly, hover and ascend quickly.
+
+The WS's Armor
+The full set grants 54 defense, or 43 with the Face Guard. Both grant 10% movement speed, 25% reduced mana cost and 3 extra minion slots.
+Recover 1 charge every 20 seconds, up to 6. Full charge grants 35% more damage. Blocking, blinking and opening a vortex each cost 1 charge. Double-tap left or right to dash for free.
+By default, press V to blink, X to open a vortex and G to toggle Dark Flame. Dark Flame multiplies the armor bonus for up to 13.5× damage. Dark Flame blocks healing and drains a full life bar in 15 seconds. Removing the set does not stop it.

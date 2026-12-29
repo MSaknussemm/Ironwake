@@ -1,0 +1,65 @@
+Items: {
+	WarlockFaceguard: {
+		DisplayName: The WS's Faceguard
+		Tooltip: The full set automatically spends 1 charge to block a dodgeable hit
+	}
+
+	WarlockCuirass: {
+		DisplayName: The WS's Cuirass
+		Tooltip:
+			'''
+			The full set unlocks Dark Flame. Lower life increases damage
+			Dark Flame blocks healing and drains a full life bar in 15 seconds
+			'''
+	}
+
+	WarlockGreaves: {
+		DisplayName: The WS's Greaves
+		Tooltip:
+			'''
+			With the full set, double-tap left or right to dash
+			At 4 to 6 charges, dash farther and deal more damage
+			'''
+	}
+}
+
+Projectiles: {
+	CopperWard.DisplayName: Copper Ward
+	BlinkGate.DisplayName: Star Gate
+	AlchemicalRift.DisplayName: Alchemical Vortex
+	WarlockRush.DisplayName: Starfall Rush
+	DarkFlame.DisplayName: Dark Flame
+}
+
+Keybinds: {
+	WarlockBlink.DisplayName: Blink
+	WarlockRift.DisplayName: Alchemical Vortex
+	WarlockFlame.DisplayName: Dark Flame
+}
+
+Warlock: {
+	SetBonus:
+		'''
+		10% increased movement speed, 25% reduced mana cost and 3 extra minion slots
+		{0}/6 charges. Start each world fully charged. Recover 1 every {5} seconds in the full set
+		Gain 5% damage per charge for the first 5 charges and 35% total at 6
+		Automatically blocking a dodgeable hit, blinking or opening a vortex costs 1 charge each
+		Double-tap left or right to dash for free. With charges, impacts grant 4 frames of immunity
+		At zero charges, gain another 25% speed (35% total) and dash farthest without impact damage
+		{1} Blink to a valid position at the cursor, up to 75 tiles away
+		{2} Open a vortex at the cursor for 1.5 seconds. Range 75 tiles, radius 6 tiles
+		The vortex clears most hostile shots and traps ordinary enemies. Bosses can move freely
+		It deals 300 base damage every 0.25 seconds for up to 6 hits, then 600 when it closes
+		{3} Toggle Dark Flame. It blocks healing and drains a full life bar in 15 seconds
+		Removing the set does not stop the drain. Press again to extinguish the flame
+		Lower life increases damage. Armor and Dark Flame multiply, up to 1.35 × 10 = 13.5×
+		Within {4} tiles, ordinary enemies lose 10% of maximum life each second. Bosses lose 1%
+		'''
+	Unbound: Unbound
+	NoHealing: I can't heal you while Dark Flame is burning.
+	Death: "{0} died in the embers of the world."
+	Meter: The WS's Armor   {0}/6   Damage ×{1}
+	Remaining: Next charge in {0}s
+	Burning: Dark Flame has {0}s left. Healing blocked
+	Move: Hold left mouse to drag
+}

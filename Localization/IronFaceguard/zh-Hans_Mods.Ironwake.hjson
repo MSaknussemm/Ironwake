@@ -1,0 +1,10 @@
+Items: {
+	IronFaceguard: {
+		DisplayName: 面部护具
+		Tooltip:
+			'''
+			可用头部染料染色
+			与「{$Mods.Ironwake.Items.WarlockCuirass.DisplayName}」和「{$Mods.Ironwake.Items.WarlockGreaves.DisplayName}」组成套装
+			'''
+	}
+}

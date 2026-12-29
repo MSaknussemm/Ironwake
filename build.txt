@@ -1,0 +1,4 @@
+displayName = The WS's gear
+author = ws
+version = 1.5.4
+buildIgnore = *.csproj, *.user, *.sln, bin/**, obj/**, .vs/**, .git/**, Tools/**, README.md, ArtNotes.md, icon_workshop.png

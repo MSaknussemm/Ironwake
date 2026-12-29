@@ -1,0 +1,12 @@
+Items: {
+	DuskCloak: {
+		DisplayName: Deep Violet Cloak
+		Tooltip:
+			'''
+			Allows flight and slow falling
+			Press Down in flight to hover and Up to stop hovering
+			Hold Up for rapid ascent
+			With {$Mods.Ironwake.Items.WarlockCuirass.DisplayName}, the cloak and belt share the chest dye
+			'''
+	}
+}

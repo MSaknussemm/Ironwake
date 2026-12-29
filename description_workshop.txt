@@ -1,0 +1,91 @@
+[h2]The WS's gear[/h2]
+两把近战武器、一套月后盔甲、可悬停的斗篷翅膀，以及青白两色的兜帽与长袍。
+
+[h2]工作台 · 面部护具与红蜻蜓[/h2]
+[list]
+[*][b]面部护具[/b]　铁锭和铅锭合计 3 个，可混用。提供 3 点防御，可替代套装护面。
+[*][b]红蜻蜓[/b]　蘑菇长矛 ×1、红蜻蜓（昆虫）×1、暗影之魂 ×5、光明之魂 ×5。启用 THEWSsMOD 时，可用其中的同名武器替代昆虫。
+[/list]
+左键刺击召唤 5 只幻象。连续第 4 刺召唤 7 只，枪身伤害提高 50%。按住右键至少 0.15 秒后松开，携 9 只幻象冲刺最多 45 格。被枪身标记的敌人会在 6 帧后受到 2 倍枪身伤害。
+
+[h2]重型工作台 · 遗忘者之锤[/h2]
+链锤 ×1、链条 ×10、暗影之魂 ×8、甲虫外壳 ×6。
+[list]
+[*][b]轻点左键[/b]　挥锤击中实心物块或平台顶面，释放半径 8.25 格的圆形冲击波。同向移动 10 格蓄满冲锋，下一次普通挥锤造成 2.5 倍武器伤害，冲击波半径增至 18 格。满冲锋时按住下键挥锤可让地裂向两侧各延伸 12 格。
+[*][b]长按左键 0.6 秒后松开[/b]　向光标冲撞最多 18 格。撞中敌人时强制击退，撞上实心物块或平台顶面时停下。两种撞击都会释放半径 8.25 格的冲击波。一次冲撞对同一敌人只造成一次伤害。
+[*][b]右键[/b]　向下猛砸，落地时向上释放半径 16.5 格的半圆冲击波。下落越快，武器伤害越高。
+[/list]
+冲撞和下砸不受冲锋影响，也不消耗冲锋。
+
+[h2]远古操纵机 · The WS's Armor 与深紫斗篷[/h2]
+每件都需要夜明锭和日耀、星旋、星云、星尘四种碎片。
+[list]
+[*]The WS's 护面　8 个夜明锭，四种碎片各 10 个
+[*]The WS's 胸甲　16 个夜明锭，四种碎片各 20 个
+[*]The WS's 护腿　12 个夜明锭，四种碎片各 15 个
+[*]深紫斗篷（翅膀）　10 个夜明锭，四种碎片各 14 个
+[/list]
+[b]深紫斗篷[/b]　提供飞行和缓降。飞行时按向下键悬停，按向上键取消悬停，按住向上键快速上升。搭配套装胸甲时，斗篷与腰带共用胸甲染料。
+
+[b]套装效果[/b]　护面、胸甲和护腿共 54 点防御，换用面部护具则为 43 点。两种搭配均提高 10% 移速、降低 25% 魔力消耗，增加 3 个召唤栏位。
+
+[b]充能[/b]　进入世界时充满 6 格，穿齐后每 20 秒恢复 1 格。前 5 格每格提高 5% 伤害，满格时合计提高 35%。自动格挡一次可闪避的攻击、传送或开启漩涡各消耗 1 格。
+
+[b]默认操作[/b]
+[list]
+[*][b]双击左或右方向键[/b]　冲刺不耗充能。有 4 至 6 格时冲刺更远、撞击伤害更高。零格时总移速加成升至 35%，冲刺最远，撞击不造成伤害。
+[*][b]V · 传送[/b]　传送至光标指向的可用位置，最远 75 格。
+[*][b]X · 消弹漩涡[/b]　在 75 格内开启半径 6 格的漩涡，持续 1.5 秒。清除可拦截的敌方弹幕并束缚普通敌怪。最多切割 6 次，每次基础伤害 300，闭合时再造成 600。首领免疫束缚。
+[*][b]G · 暗炎[/b]　生命越低，伤害倍率越高，与盔甲倍率相乘，最高 1.35 × 10 = 13.5 倍。半径 30 格内的普通敌怪每秒损失最大生命值的 10%，首领损失 1%。
+[/list]
+[b]暗炎会阻止治疗，满血持续开启 15 秒也会致死。脱下套装仍会扣血，再按一次技能键可熄灭。[/b]
+
+[h2]织布机 · 兜帽与长袍[/h2]
+白布兜帽需要 5 个丝绸，白色长袍需要 15 个。用普通长袍再加 3 个丝绸可制作短立领款，加 5 个可制作立领款。任一白色款式加 1 个青绿染料即可制成青色款。
+
+[hr][/hr]
+
+[h2]The WS's gear[/h2]
+Two melee weapons, a post-Moon Lord armor set, a cloak that lets you fly and hover and dyeable hoods and robes in teal and white.
+
+[h2]Work Bench · Face Guard and Red Dragonfly[/h2]
+[list]
+[*][b]Face Guard[/b]　Use 3 Iron or Lead Bars in any combination. Grants 3 defense and can replace the set's Faceguard.
+[*][b]Red Dragonfly[/b]　1 Mushroom Spear, 1 Red Dragonfly (critter), 5 Souls of Night and 5 Souls of Light. With THEWSsMOD, its spear can replace the critter.
+[/list]
+Left-click to thrust and summon 5 phantoms. Every fourth consecutive thrust summons 7 and deals 50% more spear damage. Hold right-click for at least 0.15 seconds and release to dash up to 45 tiles with 9 phantoms. Enemies marked by the spear take double spear damage 6 ticks later.
+
+[h2]Heavy Work Bench · The Mace of the Forgotten One[/h2]
+1 Mace, 10 Chains, 8 Souls of Night and 6 Beetle Husks.
+[list]
+[*][b]Tap left-click[/b] to swing. Hit a solid block or the top of a platform to release an 8.25-tile shockwave. Run 10 tiles in one direction to charge your next swing for 2.5× weapon damage and an 18-tile shockwave. Hold Down and swing at full charge to split the ground 12 tiles each way.
+[*][b]Hold left-click for 0.6 seconds[/b] and release to rush up to 18 tiles toward the cursor. Launch enemies on contact and stop at solid blocks or platform tops. Both impacts release an 8.25-tile shockwave. Each enemy takes damage once per rush.
+[*][b]Right-click[/b] to slam down. Landing releases an upward semicircular shockwave with a radius of 16.5 tiles. Faster falls deal more weapon damage.
+[/list]
+Rushes and slams neither benefit from nor consume your run charge.
+
+[h2]Ancient Manipulator · The WS's Armor and Deep Violet Cloak[/h2]
+Each piece requires Luminite Bars and all four types of fragments (Solar, Vortex, Nebula and Stardust).
+[list]
+[*]The WS's Faceguard　8 bars and 10 of each fragment
+[*]The WS's Cuirass　16 bars and 20 of each fragment
+[*]The WS's Greaves　12 bars and 15 of each fragment
+[*]Deep Violet Cloak (wings)　10 bars and 14 of each fragment
+[/list]
+[b]Deep Violet Cloak[/b]　Press Down in flight to hover, press Up to stop hovering and hold Up to ascend quickly. The cloak also allows slow falling. With the cuirass equipped, it uses the same dye as the belt.
+
+[b]Set bonus[/b]　The full set grants 54 defense, or 43 with the Face Guard. Both versions grant 10% movement speed, 25% reduced mana cost and 3 extra minion slots.
+
+[b]Charges[/b]　Enter a world with 6 charges. Recover 1 every 20 seconds while wearing the set. Gain 5% damage per charge for the first 5 and 35% total at 6. Automatically blocking a dodgeable hit, blinking or opening a vortex costs 1 charge each.
+
+[b]Default controls[/b]
+[list]
+[*][b]Double-tap left or right[/b] to dash for free. With 4 to 6 charges, dash farther and hit harder. At zero, total movement speed increases by 35% and your dash travels farthest without impact damage.
+[*][b]V · Blink[/b]　Teleport to a valid spot at the cursor, up to 75 tiles away.
+[*][b]X · Alchemical Vortex[/b]　Open a vortex with a 6-tile radius up to 75 tiles away for 1.5 seconds. It clears most hostile shots and traps ordinary enemies. Up to 6 cuts deal 300 base damage each, followed by 600 when it closes. Bosses can move freely.
+[*][b]G · Dark Flame[/b]　Damage rises as life falls and multiplies with the armor bonus, up to 1.35 × 10 = 13.5×. Ordinary enemies within 30 tiles lose 10% of maximum life per second. Bosses lose 1%.
+[/list]
+[b]Dark Flame blocks healing and drains a full life bar in 15 seconds. Removing the set does not stop it. Press the skill key again to extinguish it.[/b]
+
+[h2]Loom · Hoods and robes[/h2]
+A White Cloth Hood costs 5 Silk and a White Robe costs 15. Add 3 Silk to a plain robe for a low collar or 5 for a stand collar. Combine any white style with 1 Teal Dye for its teal version.

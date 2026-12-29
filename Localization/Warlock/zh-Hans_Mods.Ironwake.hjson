@@ -1,0 +1,65 @@
+Items: {
+	WarlockFaceguard: {
+		DisplayName: The WS's 护面
+		Tooltip: 穿齐三件后，自动消耗 1 层充能格挡可闪避的攻击
+	}
+
+	WarlockCuirass: {
+		DisplayName: The WS's 胸甲
+		Tooltip:
+			'''
+			穿齐三件可开启暗炎。生命越低，伤害越高
+			暗炎阻止治疗，满血持续开启 15 秒也会致死
+			'''
+	}
+
+	WarlockGreaves: {
+		DisplayName: The WS's 护腿
+		Tooltip:
+			'''
+			穿齐三件后，双击左或右方向键可冲刺
+			有 4 至 6 层充能时，冲刺距离和伤害提高
+			'''
+	}
+}
+
+Projectiles: {
+	CopperWard.DisplayName: 六角铜盾
+	BlinkGate.DisplayName: 星门
+	AlchemicalRift.DisplayName: 消弹漩涡
+	WarlockRush.DisplayName: 星陨冲刺
+	DarkFlame.DisplayName: 暗炎
+}
+
+Keybinds: {
+	WarlockBlink.DisplayName: 传送
+	WarlockRift.DisplayName: 消弹漩涡
+	WarlockFlame.DisplayName: 暗炎
+}
+
+Warlock: {
+	SetBonus:
+		'''
+		移动速度提高 10%，魔力消耗降低 25%，召唤栏位增加 3 个
+		充能 {0}/6，进入世界时充满。穿齐套装后每 {5} 秒恢复 1 层
+		前 5 层每层使伤害提高 5%，满 6 层时合计提高 35%
+		自动格挡可闪避的攻击、传送和开启漩涡各消耗 1 层充能
+		双击左或右方向键冲刺，不消耗充能。有充能时撞击敌人可获得 4 帧无敌
+		零层时移速额外提高 25%（合计 35%），冲刺最远，撞击不造成伤害
+		{1} 传送至光标所指的可用位置，最远 75 格
+		{2} 在光标处开启半径 6 格的消弹漩涡，施法距离 75 格，持续 1.5 秒
+		漩涡清除可拦截的敌方弹幕，束缚普通敌怪。首领免疫束缚
+		每 0.25 秒切割一次，最多 6 次，每次基础伤害 300，闭合时再造成 600
+		{3} 点燃或熄灭暗炎。禁止治疗，满血持续开启 15 秒也会致死
+		脱下套装仍会扣血，可再次按键熄灭。生命越低，暗炎伤害倍率越高
+		盔甲充能与暗炎的伤害倍率相乘，最高 1.35 × 10 = 13.5 倍
+		半径 {4} 格内的普通敌怪每秒损失最大生命值的 10%，首领损失 1%
+		'''
+	Unbound: 未绑定
+	NoHealing: 暗炎还在燃烧，我现在没法治疗你。
+	Death: "{0}死于世界的余烬"
+	Meter: The WS's Armor　{0}/6　伤害 ×{1}
+	Remaining: "{0} 秒后恢复一层"
+	Burning: 暗炎剩余 {0} 秒，无法治疗
+	Move: 按住左键拖动
+}

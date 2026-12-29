@@ -1,0 +1,10 @@
+Items: {
+	IronFaceguard: {
+		DisplayName: Face Guard
+		Tooltip:
+			'''
+			Accepts head dyes
+			Completes the set with {$Mods.Ironwake.Items.WarlockCuirass.DisplayName} and {$Mods.Ironwake.Items.WarlockGreaves.DisplayName}
+			'''
+	}
+}

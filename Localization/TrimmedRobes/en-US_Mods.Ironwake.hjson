@@ -1,0 +1,11 @@
+Items: {
+	WhiteTrimmedRobe: {
+		DisplayName: White Low-Collar Robe
+		Tooltip: Body dye also colors the hem
+	}
+
+	TealTrimmedRobe: {
+		DisplayName: Teal Low-Collar Robe
+		Tooltip: Body dye also colors the hem
+	}
+}

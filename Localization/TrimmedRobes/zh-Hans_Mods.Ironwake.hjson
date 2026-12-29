@@ -1,0 +1,11 @@
+Items: {
+	WhiteTrimmedRobe: {
+		DisplayName: 白色短立领长袍
+		Tooltip: 衣身和袍摆共用上身染料
+	}
+
+	TealTrimmedRobe: {
+		DisplayName: 青色短立领长袍
+		Tooltip: 衣身和袍摆共用上身染料
+	}
+}

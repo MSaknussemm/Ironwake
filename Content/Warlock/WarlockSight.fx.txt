@@ -1,0 +1,29 @@
+// Compile with fxc /T fx_2_0 /Fo WarlockSight.fxc WarlockSight.fx.txt
+sampler uImage0 : register(s0);
+float2 sceneSize;
+float2 ash;
+float4 lens0, lens1, lens2, lens3, lens4, lens5;
+
+float2 bend(float2 pixel, float4 lens)
+{
+    float2 d = pixel - lens.xy;
+    float falloff = saturate(1 - dot(d,d) * lens.z);
+    float2 tangent = float2(-d.y, d.x);
+    return (d * (0.22 * abs(lens.w)) + tangent * lens.w) * falloff * falloff;
+}
+
+float4 sight(float2 uv : TEXCOORD0) : COLOR0
+{
+    float2 p = uv * sceneSize;
+    float2 shift = bend(p,lens0) + bend(p,lens1) + bend(p,lens2)
+                 + bend(p,lens3) + bend(p,lens4) + bend(p,lens5);
+    float4 c = tex2D(uImage0, saturate(uv + shift / sceneSize));
+    float gray = dot(c.rgb, float3(0.299, 0.587, 0.114));
+    c.rgb = lerp(c.rgb, gray.xxx, ash.x) * (1 - ash.y);
+    return c;
+}
+
+technique CosmicSight
+{
+    pass WarlockSight { PixelShader = compile ps_3_0 sight(); }
+}

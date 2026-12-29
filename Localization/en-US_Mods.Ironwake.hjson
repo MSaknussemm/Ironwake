@@ -1,0 +1,62 @@
+Items: {
+	WhiteHood: {
+		DisplayName: White Cloth Hood
+		Tooltip: Uses the head dye slot
+	}
+
+	WhiteRobe: {
+		DisplayName: White Robe
+		Tooltip: The chest dye colors both the robe and its hem
+	}
+
+	TealCopperHood: {
+		DisplayName: Teal Cloth Hood
+		Tooltip: Uses the head dye slot
+	}
+
+	TealRobe: {
+		DisplayName: Teal Robe
+		Tooltip: The chest dye colors both the robe and its hem
+	}
+
+	RedDragonfly: {
+		DisplayName: Red Dragonfly
+		Tooltip:
+			'''
+			Left-click to thrust and summon 5 phantoms
+			Every fourth consecutive thrust deals 50% more spear damage and summons 7 phantoms
+			Each phantom deals 54 base damage plus 0.5% of the target's maximum life (0.1% for bosses)
+			The tip deals 5% of maximum life (0.5% for bosses). This doubles during a dash
+			Hold right-click for at least 9 ticks, then release to dash up to 45 tiles with 9 phantoms
+			The spear and its glowing tip extend into terrain
+			Dash through enemies and platforms. Solid blocks stop the dash
+			Enemies marked by the spear during a dash take double spear damage 6 ticks later
+			'''
+	}
+
+	IronwakeMace: {
+		DisplayName: The Mace of the Forgotten One
+		Tooltip:
+			'''
+			Move 10 tiles in one direction to charge your next normal swing for 2.5× weapon damage
+			Tap left-click to swing. Hit a solid block or the top of a platform to release a shockwave
+			The shockwave has a radius of 8.25 tiles, or 18 at full charge
+			Hold left-click for at least 0.6 seconds, then release to rush up to 18 tiles toward the cursor
+			A rush launches enemies and stops at solid blocks or the top of a platform
+			Both types of impact release a circular shockwave with a radius of 8.25 tiles
+			Each enemy takes damage only once per rush
+			Right-click to slam down and release an upward shockwave with a radius of 16.5 tiles
+			Rushes and slams neither benefit from nor consume your run charge
+			Falling 10 tiles from rest doubles weapon damage without affecting the maximum-life bonus
+			Hits deal an extra 20% of maximum life (2% for bosses), or 50% (5% for bosses) on charged swings and fissures
+			At full charge, hold Down and swing for a 4.5-tile shockwave and fissures 12 tiles each way
+			'''
+	}
+}
+
+Projectiles: {
+	MaceMotion.DisplayName: The Mace of the Forgotten One
+	DragonflySpear.DisplayName: Red Dragonfly
+	DragonflySpirit.DisplayName: Phantom Dragonfly
+	DragonflyLight.DisplayName: Dragonfly Radiance
+}

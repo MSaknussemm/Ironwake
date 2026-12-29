@@ -1,0 +1,12 @@
+Items: {
+	DuskCloak: {
+		DisplayName: 深紫斗篷
+		Tooltip:
+			'''
+			允许飞行和缓降
+			飞行时按向下键悬停，按向上键取消悬停
+			按住向上键快速上升
+			穿戴「{$Mods.Ironwake.Items.WarlockCuirass.DisplayName}」时，斗篷与腰带共用胸甲染料
+			'''
+	}
+}
